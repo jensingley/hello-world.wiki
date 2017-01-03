@@ -2,3 +2,7 @@
 ## this is what h2 looks like
 
 ### and this is h3
+
+***
+Horizontal rule?
+***
