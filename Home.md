@@ -9,3 +9,5 @@ Horizontal rule?
 <https://github.com/>
 
 [This is Link Text](https://github.com)
+
+![Image URL Text](https://github.com/powershell)
